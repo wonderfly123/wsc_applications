@@ -30,7 +30,7 @@ export function buildSystemPrompt(): string {
     '',
     'HOUSE STYLE (facts you may use without them being in the inputs):',
     `- Warehouse: ${HOUSE_STYLE.warehouseAddress}`,
-    `- Windansea contact line: ${HOUSE_STYLE.windanseaContact}`,
+    `- Windandsea contact line: ${HOUSE_STYLE.windanseaContact}`,
     `- Post-event steps: ${HOUSE_STYLE.postEventSteps.join('; ')}`,
     '- Packages: ' +
       Object.entries(HOUSE_STYLE.packages)

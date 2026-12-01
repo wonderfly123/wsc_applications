@@ -14,7 +14,7 @@ const minimal = {
   setTimes: null,
   breakdown: [{ item: 'Total coconuts', detail: '100' }],
   supplies: [{ heading: 'Delivery', bullets: ['1x dolly'] }],
-  contacts: [{ label: 'Windansea', value: 'Trent LiVolsi, 732-575-5774' }],
+  contacts: [{ label: 'Windandsea', value: 'Trent LiVolsi, 732-575-5774' }],
   openItems: [],
 }
 

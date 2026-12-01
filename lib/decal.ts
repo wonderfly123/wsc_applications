@@ -133,7 +133,7 @@ export function buildDecalEmail(
   const html = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; color: #333; font-size: 14px; line-height: 1.6;">
       <p>Hi Marcus,</p>
-      <p>New decal order from Windansea Coconuts${order.rush ? ' — <strong>this one is a rush</strong>' : ''}. Details below, and the order sheet is attached as a PDF${logoFilename ? ' along with the logo file' : ''}.</p>
+      <p>New decal order from Windandsea Coconuts${order.rush ? ' — <strong>this one is a rush</strong>' : ''}. Details below, and the order sheet is attached as a PDF${logoFilename ? ' along with the logo file' : ''}.</p>
       <table style="border-collapse: collapse; width: 100%;">
         ${rows
           .map(
@@ -145,12 +145,12 @@ export function buildDecalEmail(
           .join('')}
       </table>
       <p style="margin-top: 20px;">Reply to this email to reach Trent directly.</p>
-      <p>Thanks,<br/>Windansea Coconuts 🥥</p>
+      <p>Thanks,<br/>Windandsea Coconuts 🥥</p>
     </div>
   `
 
   const text = [
-    `New decal order from Windansea Coconuts${order.rush ? ' (RUSH)' : ''}`,
+    `New decal order from Windandsea Coconuts${order.rush ? ' (RUSH)' : ''}`,
     '',
     ...rows.map(([k, v]) => `${k}: ${v}`),
   ].join('\n')

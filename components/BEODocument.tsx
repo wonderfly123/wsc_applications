@@ -64,7 +64,7 @@ export function BEODocument({ data, taskId }: { data: BEOData; taskId: string })
       <div className="bg-[#878774] pt-10 pb-[34px] px-14 flex justify-between items-start">
         <div>
           <h1 className="font-[family-name:var(--font-cormorant)] font-light text-[34px] text-white tracking-[0.03em] leading-none">
-            Windansea Coconuts
+            Windandsea Coconuts
           </h1>
           <p className="text-[13px] font-normal tracking-[0.2em] text-white/55 mt-[7px] uppercase font-[family-name:var(--font-jost)]">
             Banquet Event Order
@@ -76,7 +76,7 @@ export function BEODocument({ data, taskId }: { data: BEOData; taskId: string })
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/logo.png"
-          alt="Windansea Coconuts"
+          alt="Windandsea Coconuts"
           className="h-16 w-auto object-contain"
         />
       </div>

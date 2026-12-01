@@ -56,7 +56,7 @@ export const LJBTC_EXEMPLAR: RosDocument = {
             'Grab photos for socials before leaving',
           ],
         },
-        { time: '2:15 PM', title: 'Depart', bullets: ['Drop-off only, no Windansea staff during service'] },
+        { time: '2:15 PM', title: 'Depart', bullets: ['Drop-off only, no Windandsea staff during service'] },
         {
           time: 'Post Event',
           title: '',
@@ -90,7 +90,7 @@ export const LJBTC_EXEMPLAR: RosDocument = {
     { label: 'Event Manager', value: 'Trina Ngo, LJBTC, 858-551-4666, TNgo@ljbtc.com' },
     { label: 'Sales Coordinator', value: 'Ilona Ermolova, LJBTC, 858-551-4654, IErmolova@ljbtc.com' },
     { label: 'Client Team', value: 'Avery Huber, LJBTC, AHuber@ljbtc.com' },
-    { label: 'Windansea', value: 'Trent LiVolsi, 732-575-5774' },
+    { label: 'Windandsea', value: 'Trent LiVolsi, 732-575-5774' },
   ],
   openItems: ['Stamp logo file from Trina'],
 }

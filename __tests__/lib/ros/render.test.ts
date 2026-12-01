@@ -15,13 +15,13 @@ describe('renderRos', () => {
   it('round-trips the main content through extractDocxText', async () => {
     const buf = await renderRos(LJBTC_EXEMPLAR)
     const text = await extractDocxText(buf)
-    expect(text).toContain('WINDANSEA COCONUTS — RUN OF SHOW')
+    expect(text).toContain('WINDANDSEA COCONUTS — RUN OF SHOW')
     expect(text).toContain('LJBTC | End of Summer Luau Drop-Off')
     expect(text).toContain('Entrance & Check-In:')
     expect(text).toContain('EVENT DAY — FRIDAY, OCTOBER 9')
     expect(text).toContain('12:45 PM — Warehouse Pickup')
     expect(text).toContain('Total coconuts | 100')
-    expect(text).toContain('Windansea: Trent LiVolsi, 732-575-5774')
+    expect(text).toContain('Windandsea: Trent LiVolsi, 732-575-5774')
     expect(text).toContain('CONFIRM BEFORE EVENT')
   })
 

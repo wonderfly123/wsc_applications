@@ -39,7 +39,7 @@ afterEach(() => {
 describe('BEODocument', () => {
   it('renders the header with brand name', () => {
     render(<BEODocument data={sampleData} taskId="abc123" />)
-    expect(screen.getByText('Windansea Coconuts')).toBeDefined()
+    expect(screen.getByText('Windandsea Coconuts')).toBeDefined()
     expect(screen.getByText('Banquet Event Order')).toBeDefined()
   })
 

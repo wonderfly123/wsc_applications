@@ -7,14 +7,14 @@ export default function IntakeIndexPage() {
         <div className="max-w-2xl mx-auto px-6 py-5 flex items-center gap-4">
           <Image
             src="/logo.png"
-            alt="Windansea Coconuts"
+            alt="Windandsea Coconuts"
             width={40}
             height={40}
             className="rounded-lg"
           />
           <div>
             <p className="font-[family-name:var(--font-cormorant)] text-xl font-medium text-white leading-tight">
-              Windansea Coconuts
+              Windandsea Coconuts
             </p>
             <p className="text-xs text-white/70 font-[family-name:var(--font-jost)] tracking-wide uppercase">
               Event Intake Form
@@ -29,7 +29,7 @@ export default function IntakeIndexPage() {
         </h1>
         <p className="text-base text-[#878774] font-[family-name:var(--font-jost)] leading-relaxed mb-6">
           Each client receives a unique intake form link via email when their event is confirmed.
-          If you can&apos;t find your link, check your inbox for an email from Windansea Coconuts
+          If you can&apos;t find your link, check your inbox for an email from Windandsea Coconuts
           or reach out to{' '}
           <a href="mailto:harrison@windandseacoconuts.com" className="underline text-[#8b6914]">
             harrison@windandseacoconuts.com

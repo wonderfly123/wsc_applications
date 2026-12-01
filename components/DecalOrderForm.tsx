@@ -89,7 +89,7 @@ export function DecalOrderForm() {
           Order a decal
         </h1>
         <p className="text-sm text-[#878774] font-[family-name:var(--font-jost)] mb-6">
-          This form is for the Windansea team. Enter the password to continue.
+          This form is for the Windandsea team. Enter the password to continue.
         </p>
         <label className={labelClass} htmlFor="decal-password">
           Password
@@ -219,7 +219,7 @@ function OrderForm({ password, onUnauthorized }: { password: string; onUnauthori
         </h1>
         <p className="text-[15px] text-[#878774] font-[family-name:var(--font-jost)] leading-relaxed">
           Fill in the job details and this sends an email to Marcus with everything he needs, logo attached.
-          Windansea decals run either 40&quot; or 20&quot; wide — pick the size below.
+          Windandsea decals run either 40&quot; or 20&quot; wide — pick the size below.
         </p>
       </div>
 

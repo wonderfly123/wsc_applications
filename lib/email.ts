@@ -104,20 +104,20 @@ export async function sendIntakeEmail(params: {
   const transporter = getTransporter()
 
   await transporter.sendMail({
-    from: `Windansea Coconuts <${SMTP_USER}>`,
+    from: `Windandsea Coconuts <${SMTP_USER}>`,
     to,
     cc: EVENT_LEAD_EMAIL,
-    subject: `Welcome to Windansea Coconuts, let's plan your event`,
+    subject: `Welcome to Windandsea Coconuts, let's plan your event`,
     html: `
       <div style="font-family: Arial, sans-serif; max-width: 600px; color: #333; font-size: 14px; line-height: 1.6;">
         <p>Hi ${clientName},</p>
-        <p>Thank you for booking with Windansea Coconuts. We're looking forward to your event.</p>
+        <p>Thank you for booking with Windandsea Coconuts. We're looking forward to your event.</p>
         <p>I've copied Trent, your Event Lead, who'll be your main point of contact from here through service. Either of us is happy to help with anything along the way.</p>
         <p>To get started, please fill out the event details form below. We need this information to plan and confirm your event, so please complete it as soon as you can.</p>
         <p><a href="${intakeUrl}" style="color: #1a73e8;">Share your event details here</a></p>
         <p>This link is unique to your event, so please return anytime. Your details are saved and ready to refine whenever you'd like.</p>
         <p>We can't wait to create something memorable for you.</p>
-        <p>Warmly,<br/>Harrison<br/>Owner, Windansea Coconuts 🥥</p>
+        <p>Warmly,<br/>Harrison<br/>Owner, Windandsea Coconuts 🥥</p>
       </div>
     `,
   })
@@ -131,7 +131,7 @@ export async function sendDecalOrderEmail(params: {
 }) {
   const transporter = getTransporter()
   await transporter.sendMail({
-    from: `Windansea Coconuts <${SMTP_USER}>`,
+    from: `Windandsea Coconuts <${SMTP_USER}>`,
     to: DECAL_RECIPIENT,
     cc: DECAL_CC,
     replyTo: DECAL_REPLY_TO,

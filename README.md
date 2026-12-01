@@ -1,6 +1,6 @@
-# Windansea Coconuts — Operations App
+# Windandsea Coconuts — Operations App
 
-Next.js app that automates event and wholesale operations for Windansea Coconuts. Hosted on Vercel at `https://windansea.vercel.app`.
+Next.js app that automates event and wholesale operations for Windandsea Coconuts. Hosted on Vercel at `https://windansea.vercel.app`.
 
 It connects Pipedrive, Square, ClickUp, and Gmail so that deals, invoices, and decal orders flow into the right place without anyone re-typing them.
 
@@ -195,7 +195,7 @@ Set these in Vercel (Production) and in `.env.local` for development. `.env*.loc
 
 | Variable | Used by | Description |
 |----------|---------|-------------|
-| `CLICKUP_API_KEY` | Everything | ClickUp personal API token for the Windansea Coconuts account |
+| `CLICKUP_API_KEY` | Everything | ClickUp personal API token for the Windandsea Coconuts account |
 | `CLICKUP_LIST_ID` | Pipedrive webhook | Events list ID |
 | `SMTP_PASS` | All email | Google Workspace app password for harrison@windandseacoconuts.com |
 | `SQUARE_TOKEN` | Square webhook | Square access token, used to fetch the invoice's order and line items |

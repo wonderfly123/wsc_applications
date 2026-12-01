@@ -1,9 +1,9 @@
 /**
- * Fixed Windansea facts the ROS writer may use without them appearing in the
+ * Fixed Windandsea facts the ROS writer may use without them appearing in the
  * event inputs. Anything NOT here and not in the inputs is an open item.
  */
 export const HOUSE_STYLE = {
-  companyName: 'Windansea Coconuts',
+  companyName: 'Windandsea Coconuts',
   warehouseAddress: '9040 Kenamar Dr, Unit 403, San Diego',
   windanseaContact: 'Trent LiVolsi, 732-575-5774',
   postEventSteps: [
@@ -11,7 +11,7 @@ export const HOUSE_STYLE = {
     'Confirm final payment received, follow up on invoice if not',
   ],
   packages: {
-    Sandcastle: 'Delivery only: custom branded coconuts, prepped and hand-delivered. No Windansea staff during service.',
+    Sandcastle: 'Delivery only: custom branded coconuts, prepped and hand-delivered. No Windandsea staff during service.',
     Cabana: 'Delivery plus live service: a coconut specialist serves guests from a styled service cart.',
     Villa: 'Top tier: delivery, live service, and premium brand activation with tailored presentation.',
   },
@@ -34,9 +34,9 @@ export const HOUSE_STYLE = {
       'Drain buckets and strainers',
     ],
     'Display & Setup': [
-      'Cart with Windansea decal',
+      'Cart with Windandsea decal',
       'Umbrella',
-      'Windansea signage',
+      'Windandsea signage',
       'Client signage',
       'Table if client is not providing a bar',
       'Weights or stakes to anchor on grass or wind',
@@ -61,7 +61,7 @@ export const HOUSE_STYLE = {
     'Day headings are all caps: "EVENT DAY — FRIDAY, OCTOBER 9". Multi-day events get one heading per day plus a load-out day when strike is separate.',
     'Each block has a time label and a short title; bullets are complete instructions, no trailing periods.',
     'The breakdown table always includes Total coconuts, Opened by start of service, Garnish, Package, and Certifications.',
-    'Contacts always end with the Windansea line from the house style.',
+    'Contacts always end with the Windandsea line from the house style.',
     'Post-event block always includes the house-style post-event steps.',
     'In UPDATE mode, keep the existing wording and any content that is not contradicted by new inputs, and list every change in changes.',
     'Keep each changes, openItems and discrepancies entry short: one fact, about 12 words or fewer, no explanation of why. If nothing changed, changes is a single entry: "No changes".',

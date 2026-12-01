@@ -65,7 +65,7 @@ async function embedLogo(doc: PDFDocument, logo: LogoInput | null) {
 export async function buildDecalOrderPdf(order: DecalOrder, logo: LogoInput | null): Promise<Uint8Array> {
   const doc = await PDFDocument.create()
   doc.setTitle(`Decal Order — ${clean(order.job)}`)
-  doc.setAuthor('Windansea Coconuts')
+  doc.setAuthor('Windandsea Coconuts')
 
   const page = doc.addPage([PAGE_W, PAGE_H])
   const regular = await doc.embedFont(StandardFonts.Helvetica)
@@ -74,7 +74,7 @@ export async function buildDecalOrderPdf(order: DecalOrder, logo: LogoInput | nu
   // Header band
   const bandH = 96
   page.drawRectangle({ x: 0, y: PAGE_H - bandH, width: PAGE_W, height: bandH, color: MUTED })
-  page.drawText('WINDANSEA COCONUTS', { x: MARGIN, y: PAGE_H - 38, size: 10, font: bold, color: WHITE })
+  page.drawText('WINDANDSEA COCONUTS', { x: MARGIN, y: PAGE_H - 38, size: 10, font: bold, color: WHITE })
   page.drawText('Decal Order', { x: MARGIN, y: PAGE_H - 72, size: 28, font: bold, color: WHITE })
 
   const generated = new Date().toLocaleDateString('en-US', {
@@ -167,7 +167,7 @@ export async function buildDecalOrderPdf(order: DecalOrder, logo: LogoInput | nu
   // Footer
   page.drawRectangle({ x: 0, y: 0, width: PAGE_W, height: 44, color: CREAM })
   page.drawText(`Questions? Reply to ${DECAL_REPLY_TO}`, { x: MARGIN, y: 17, size: 9, font: regular, color: MUTED })
-  const brand = 'Windansea Coconuts'
+  const brand = 'Windandsea Coconuts'
   page.drawText(brand, { x: PAGE_W - MARGIN - regular.widthOfTextAtSize(brand, 9), y: 17, size: 9, font: regular, color: MUTED })
 
   return doc.save()

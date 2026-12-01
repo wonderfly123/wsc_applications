@@ -157,7 +157,7 @@ function breakdownTable(rows: RosDocument['breakdown']): Table {
 export async function renderRos(doc: RosDocument, logo?: StampLogo): Promise<Buffer> {
   const children: (Paragraph | Table)[] = [
     new Paragraph({
-      children: [new TextRun({ text: 'WINDANSEA COCONUTS — RUN OF SHOW', bold: true, color: BLACK, size: 40 })],
+      children: [new TextRun({ text: 'WINDANDSEA COCONUTS — RUN OF SHOW', bold: true, color: BLACK, size: 40 })],
     }),
     new Paragraph({
       border: { bottom: { style: BorderStyle.SINGLE, size: 12, space: 6, color: BLUE } },
@@ -211,8 +211,8 @@ export async function renderRos(doc: RosDocument, logo?: StampLogo): Promise<Buf
   )
 
   const document = new Document({
-    creator: 'Windansea Coconuts',
-    title: `Windansea Coconuts — Run of Show — ${doc.header.subtitle}`,
+    creator: 'Windandsea Coconuts',
+    title: `Windandsea Coconuts — Run of Show — ${doc.header.subtitle}`,
     styles: {
       default: { document: { run: { font: 'Times New Roman', size: 22 } } },
       paragraphStyles: [{ id: 'ListParagraph', name: 'List Paragraph', basedOn: 'Normal', quickFormat: true }],

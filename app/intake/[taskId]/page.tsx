@@ -47,14 +47,14 @@ export default async function IntakePage({
         <div className="max-w-3xl mx-auto px-6 py-8 flex items-center gap-5">
           <Image
             src="/logo.png"
-            alt="Windansea Coconuts"
+            alt="Windandsea Coconuts"
             width={56}
             height={56}
             className="rounded-lg"
           />
           <div>
             <p className="font-[family-name:var(--font-cormorant)] text-2xl font-medium text-white leading-tight">
-              Windansea Coconuts
+              Windandsea Coconuts
             </p>
             <p className="text-sm text-white/70 font-[family-name:var(--font-jost)] tracking-widest uppercase mt-0.5">
               Event Intake Form

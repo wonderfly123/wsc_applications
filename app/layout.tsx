@@ -15,7 +15,7 @@ const jost = Jost({
 })
 
 export const metadata: Metadata = {
-  title: 'Windansea Coconuts — BEO',
+  title: 'Windandsea Coconuts — BEO',
   description: 'Banquet Event Order',
 }
 
